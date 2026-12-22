@@ -87,11 +87,12 @@ h2 small{font-size:.7em}
 .paper li{padding:.35rem 0;border-bottom:1px dashed rgba(246,240,228,.25)}
 .muted{color:var(--coffee);font:500 .85rem var(--mono)}
 .skills-grid,.projects-grid{display:grid;gap:1.6rem;margin-top:2.4rem}
-.skills-grid{grid-template-columns:repeat(3,1fr)}
+.skills-grid{grid-template-columns:repeat(2,1fr)}
 .projects-grid{grid-template-columns:repeat(2,1fr)}
 .skill-card,.project-card{position:relative;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:1.6rem;transform-style:preserve-3d;transition:transform .2s ease-out,box-shadow .2s}
 .skill-card{box-shadow:6px 6px 0 var(--coral)}
-.skill-card:nth-child(2){box-shadow:6px 6px 0 var(--coffee)}.skill-card:nth-child(3){box-shadow:6px 6px 0 var(--mint)}
+.skill-card:nth-child(2){box-shadow:6px 6px 0 var(--coffee)}.skill-card:nth-child(3){box-shadow:6px 6px 0 var(--mint)}.skill-card:nth-child(4){box-shadow:6px 6px 0 #c9a7ff}
+.skill-card code{font:500 .88em var(--mono);color:var(--coffee)}
 .skill-card:hover{box-shadow:10px 10px 0 var(--ink)}
 .skill-symbol{font-size:2.6rem;display:block;transition:transform .4s}
 .skill-card:hover .skill-symbol{transform:rotate(-12deg) scale(1.2)}
@@ -158,24 +159,25 @@ nav.open{display:flex}nav a{text-align:center}.sticker{display:none}.hero{min-he
       <span class="sticker s1" aria-hidden="true">☕</span><span class="sticker s2" aria-hidden="true">🚀</span><span class="sticker s3" aria-hidden="true">✨</span>
     </div>
   </section>
-  <div class="marquee" aria-hidden="true"><div>Java ☕ &nbsp; POO 🧱 &nbsp; HTML 🎨 &nbsp; CSS ✨ &nbsp; Git 🌱 &nbsp; GitHub 🐙 &nbsp; IntelliJ 💡 &nbsp; Lógica 🧠 &nbsp; Java ☕ &nbsp; POO 🧱 &nbsp; HTML 🎨 &nbsp; CSS ✨ &nbsp; Git 🌱 &nbsp; GitHub 🐙 &nbsp; IntelliJ 💡 &nbsp; Lógica 🧠 &nbsp;</div></div>
+  <div class="marquee" aria-hidden="true"><div>Java ☕ &nbsp; POO 🧱 &nbsp; Herança 🧬 &nbsp; Interfaces 🔌 &nbsp; Polimorfismo 🎭 &nbsp; Exceções 🧯 &nbsp; HTML 🎨 &nbsp; CSS ✨ &nbsp; Git 🌱 &nbsp; GitHub 🐙 &nbsp; IntelliJ 💡 &nbsp; Lógica 🧠 &nbsp; Java ☕ &nbsp; POO 🧱 &nbsp; Herança 🧬 &nbsp; Interfaces 🔌 &nbsp; Polimorfismo 🎭 &nbsp; Exceções 🧯 &nbsp; HTML 🎨 &nbsp; CSS ✨ &nbsp; Git 🌱 &nbsp; GitHub 🐙 &nbsp; IntelliJ 💡 &nbsp; Lógica 🧠 &nbsp;</div></div>
   <section id="sobre" class="section wrap about">
-    <div class="rv"><h2>Sobre mim <small>🧑‍💻</small></h2><p>Sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Senac, com conclusão prevista para julho de 2027. Busco uma oportunidade de estágio em desenvolvimento de software, com foco em Java. Desenvolvo meus conhecimentos por meio de cursos e exercícios práticos de lógica de programação e orientação a objetos. No DevDojo, estudo classes, objetos, encapsulamento, construtores, sobrecarga e membros estáticos. Quero aplicar o que estou aprendendo, colaborar com uma equipe e evoluir como desenvolvedor. 💪</p></div>
+    <div class="rv"><h2>Sobre mim <small>🧑‍💻</small></h2><p>Sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Senac, com conclusão prevista para julho de 2027. Busco uma oportunidade de estágio em desenvolvimento de software, com foco em Java. Desenvolvo meus conhecimentos por meio de cursos e exercícios práticos de lógica de programação e orientação a objetos. No DevDojo, já passei pela base da orientação a objetos (classes, encapsulamento, construtores, herança, classes abstratas, interfaces e polimorfismo) e agora estudo tratamento de exceções. Quero aplicar o que estou aprendendo, colaborar com uma equipe e evoluir como desenvolvedor. 💪</p></div>
     <div class="paper rv" style="--d:.15s"><h3>🎓 Formação</h3><p>Análise e Desenvolvimento de Sistemas<br>Centro Universitário Senac · EAD<br>2025 — julho de 2027 (conclusão prevista)</p><h3>📚 Estudos complementares</h3><ul><li>Java — DevDojo <span class="muted">(em andamento)</span></li><li>HTML e CSS — Curso em Vídeo e Alura</li><li>Git e GitHub — Curso em Vídeo</li><li>Excel — Curso em Vídeo e Cursa</li><li>Empreendedorismo — Fundação Bradesco</li></ul></div>
   </section>
   <section id="conhecimentos" class="section wrap">
     <div class="rv"><h2>Conhecimentos 🧰</h2><p style="color:var(--muted)">Conceitos e ferramentas aplicados nos meus estudos e exercícios.</p></div>
     <div id="skills-list" class="skills-grid">
       <article class="skill-card tilt rv"><span class="skill-symbol" aria-hidden="true">☕</span><h3>Java e lógica de programação</h3><p>Em estudo e prática: tipos de dados, operadores, condicionais, laços, arrays e arrays multidimensionais.</p></article>
-      <article class="skill-card tilt rv" style="--d:.12s"><span class="skill-symbol" aria-hidden="true">🧱</span><h3>Programação orientada a objetos</h3><p>Em estudo: classes, objetos, métodos, encapsulamento, construtores, sobrecarga e membros estáticos.</p></article>
-      <article class="skill-card tilt rv" style="--d:.24s"><span class="skill-symbol" aria-hidden="true">🛠️</span><h3>Web e ferramentas</h3><p>HTML e CSS para criar e estilizar páginas. Conhecimentos básicos de Git e GitHub: versionamento, commits e publicação de repositórios. IntelliJ IDEA nos estudos de Java.</p></article>
+      <article class="skill-card tilt rv" style="--d:.12s"><span class="skill-symbol" aria-hidden="true">🧱</span><h3>Programação orientada a objetos</h3><p>Em estudo e prática: classes, objetos, encapsulamento, construtores, sobrecarga, membros estáticos, associação, herança, sobrescrita, <code>final</code>, enums, classes abstratas, interfaces e polimorfismo (programar para a interface, não para a implementação).</p></article>
+      <article class="skill-card tilt rv"><span class="skill-symbol" aria-hidden="true">🧯</span><h3>Tratamento de exceções</h3><p>Em estudo: hierarquia <code>Throwable</code>, diferença entre <code>Error</code>, <code>Exception</code> (checked) e <code>RuntimeException</code> (unchecked), <code>try</code>/<code>catch</code>, <code>throw</code> e <code>throws</code>.</p></article>
+      <article class="skill-card tilt rv" style="--d:.12s"><span class="skill-symbol" aria-hidden="true">🛠️</span><h3>Web e ferramentas</h3><p>HTML e CSS para criar e estilizar páginas. Conhecimentos básicos de Git e GitHub: versionamento, commits e publicação de repositórios. IntelliJ IDEA nos estudos de Java.</p></article>
     </div>
   </section>
   <section id="projetos" class="section wrap">
     <div class="rv"><h2>Projetos selecionados 📁</h2><p style="color:var(--muted)">Prática em Java e projetos web educacionais. Repositórios públicos para explorar.</p></div>
     <div id="projects-list" class="projects-grid">
       <article class="project-card tilt rv" data-tab="📂 estudos práticos · em andamento"><h3>Exercícios Java ☕</h3><p>Exercícios próprios para praticar lógica e POO. O repositório reúne atividades com condicionais, repetição, arrays, classes, objetos, métodos e validação de dados.</p><p class="project-technologies">Java</p><a href="https://github.com/victor7z/exercicios-java" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a></article>
-      <article class="project-card tilt rv" style="--d:.12s" data-tab="📂 estudos de curso · em andamento"><h3>Maratona Java — DevDojo 🏃</h3><p>Registro dos estudos da Maratona Java Virado no Jiraya, da DevDojo Academy. Reúne códigos e exercícios sobre fundamentos da linguagem e introdução à orientação a objetos.</p><p class="project-technologies">Java</p><a href="https://github.com/victor7z/curso-java-devdojo" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a></article>
+      <article class="project-card tilt rv" style="--d:.12s" data-tab="📂 estudos de curso · aula 100"><h3>Maratona Java — DevDojo 🏃</h3><p>Registro dos estudos da Maratona Java Virado no Jiraya, da DevDojo Academy, já na aula 100. Reúne códigos sobre fundamentos da linguagem e orientação a objetos: herança, classes abstratas, interfaces, polimorfismo (com um exemplo de repositório em memória, arquivo e banco de dados) e tratamento de exceções.</p><p class="project-technologies">Java</p><a href="https://github.com/victor7z/curso-java-devdojo" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a></article>
       <article class="project-card tilt rv" data-tab="📂 projeto educacional · curso em vídeo"><h3>História do Android 🤖</h3><p>Página criada no Capítulo 17 do Curso em Vídeo sobre a história do mascote do Android, o Bugdroid, e a curiosidade das versões batizadas com nomes de doces. Estrutura semântica com cabeçalho, navegação, artigo e conteúdo complementar.</p><p class="project-technologies">HTML · CSS</p><div class="project-links"><a href="https://victor7z.github.io/projeto-android/" target="_blank" rel="noopener noreferrer">Ver online ↗</a><a href="https://github.com/victor7z/projeto-android" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a></div></article>
       <article class="project-card tilt rv" style="--d:.12s" data-tab="📂 projeto educacional · curso em vídeo"><h3>Cordel Moderno 📜</h3><p>Página criada para o Curso em Vídeo que apresenta o poema Cordel Moderno, de Milton Duarte, em seções de texto e imagens de fundo.</p><p class="project-technologies">HTML · CSS</p><div class="project-links"><a href="https://victor7z.github.io/projeto-cordel/" target="_blank" rel="noopener noreferrer">Ver online ↗</a><a href="https://github.com/victor7z/projeto-cordel" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a></div></article>
     </div>
@@ -241,7 +243,10 @@ const code=[
 '  <span class="k">boolean</span> buscandoEstagio = <span class="k">true</span>;',
 '',
 '  <span class="k">void</span> <span class="f">aprender</span>() {',
-'    <span class="k">while</span> (<span class="k">true</span>) <span class="f">evoluir</span>(); <span class="c">// 🚀</span>',
+'    <span class="k">while</span> (<span class="k">true</span>) {',
+'      <span class="k">try</span> { <span class="f">evoluir</span>(); } <span class="c">// 🚀</span>',
+'      <span class="k">catch</span> (<span class="k">Exception</span> e) { <span class="f">tentarDeNovo</span>(); }',
+'    }',
 '  }',
 '}'];
 const pre=document.getElementById('typed');
